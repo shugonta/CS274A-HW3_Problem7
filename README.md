@@ -20,12 +20,12 @@ uv sync
 
 2) Run:
 ```bash
-uv run python main.py
+uv run main.py
 ```
 
 3) (Optional) Select a problem set:
 ```bash
-uv run python main.py --problem-set 1
+uv run main.py --problem-set 1
 ```
 
 ---
