@@ -1,0 +1,13 @@
+[project]
+name = "CS274A-HW3_Problem7"
+version = "0.1.0"
+description = "Program for CS274A Homework3 Problem7: Bayesian Active Learning with Multi-Armed Bandits"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.2.6",
+    "scipy>=1.15.3",
+]
+[project.scripts]
+main-cli = "main"
